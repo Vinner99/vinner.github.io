@@ -1,29 +1,29 @@
 {
   "competition": "Tipsport extraliga",
   "source": "https://www.czehockey.cz/souteze-muzi/tipsport-extraliga",
-  "updated_at": "2026-11-29T11:52:12+01:00",
+  "updated_at": "2026-11-29T19:59:53+01:00",
   "teams": [
     {
       "position": 1,
-      "team": "HC Oceláři Třinec",
-      "games": 23,
-      "wins": 16,
-      "ot_wins": 2,
-      "ot_losses": 1,
-      "losses": 4,
-      "score": "89:57",
-      "points": 53
-    },
-    {
-      "position": 2,
       "team": "HC DYNAMO PARDUBICE",
-      "games": 23,
-      "wins": 16,
+      "games": 24,
+      "wins": 17,
       "ot_wins": 1,
       "ot_losses": 1,
       "losses": 5,
-      "score": "90:54",
-      "points": 51
+      "score": "93:55",
+      "points": 54
+    },
+    {
+      "position": 2,
+      "team": "HC Oceláři Třinec",
+      "games": 24,
+      "wins": 16,
+      "ot_wins": 2,
+      "ot_losses": 1,
+      "losses": 5,
+      "score": "89:60",
+      "points": 53
     },
     {
       "position": 3,
@@ -39,68 +39,68 @@
     {
       "position": 4,
       "team": "HC ŠKODA PLZEŇ",
-      "games": 23,
+      "games": 24,
       "wins": 7,
-      "ot_wins": 8,
+      "ot_wins": 9,
       "ot_losses": 1,
       "losses": 7,
-      "score": "58:52",
-      "points": 38
+      "score": "62:55",
+      "points": 40
     },
     {
       "position": 5,
       "team": "BANES Motor České Budějovice",
-      "games": 22,
-      "wins": 11,
+      "games": 23,
+      "wins": 12,
       "ot_wins": 0,
       "ot_losses": 2,
       "losses": 9,
-      "score": "61:62",
-      "points": 35
+      "score": "64:62",
+      "points": 38
     },
     {
       "position": 6,
       "team": "Mountfield HK, a.s.",
-      "games": 23,
-      "wins": 9,
+      "games": 24,
+      "wins": 10,
       "ot_wins": 2,
       "ot_losses": 3,
       "losses": 9,
-      "score": "62:58",
-      "points": 34
+      "score": "64:58",
+      "points": 37
     },
     {
       "position": 7,
       "team": "Bílí Tygři Liberec",
-      "games": 21,
+      "games": 22,
       "wins": 9,
       "ot_wins": 1,
       "ot_losses": 4,
-      "losses": 7,
-      "score": "63:57",
+      "losses": 8,
+      "score": "64:60",
       "points": 33
     },
     {
       "position": 8,
-      "team": "BYD Energie Karlovy Vary",
-      "games": 22,
+      "team": "HC Sparta Praha",
+      "games": 24,
       "wins": 9,
-      "ot_wins": 2,
-      "ot_losses": 1,
+      "ot_wins": 1,
+      "ot_losses": 4,
       "losses": 10,
-      "score": "49:48",
-      "points": 32
+      "score": "60:60",
+      "points": 33
     },
     {
       "position": 9,
-      "team": "HC Sparta Praha",
+      "team": "BYD Energie Karlovy Vary",
       "games": 23,
       "wins": 9,
-      "ot_wins": 1,
-      "ot_losses": 2,
+      "ot_wins": 2,
+      "ot_losses": 1,
       "losses": 11,
-      "score": "57:56",
-      "points": 31
+      "score": "49:50",
+      "points": 32
     },
     {
       "position": 10,
@@ -116,46 +116,46 @@
     {
       "position": 11,
       "team": "HC Litvínov",
-      "games": 23,
+      "games": 24,
       "wins": 7,
       "ot_wins": 3,
       "ot_losses": 1,
-      "losses": 12,
-      "score": "51:65",
+      "losses": 13,
+      "score": "51:67",
       "points": 28
     },
     {
       "position": 12,
-      "team": "HC VÍTKOVICE RIDERA",
-      "games": 22,
-      "wins": 6,
-      "ot_wins": 2,
-      "ot_losses": 2,
-      "losses": 12,
-      "score": "50:69",
-      "points": 24
-    },
-    {
-      "position": 13,
       "team": "BK Mladá Boleslav",
-      "games": 23,
-      "wins": 6,
+      "games": 24,
+      "wins": 7,
       "ot_wins": 2,
       "ot_losses": 2,
       "losses": 13,
-      "score": "49:73",
-      "points": 24
+      "score": "52:73",
+      "points": 27
+    },
+    {
+      "position": 13,
+      "team": "HC VÍTKOVICE RIDERA",
+      "games": 23,
+      "wins": 5,
+      "ot_wins": 3,
+      "ot_losses": 2,
+      "losses": 13,
+      "score": "50:72",
+      "points": 23
     },
     {
       "position": 14,
       "team": "HC Olomouc",
-      "games": 23,
-      "wins": 4,
+      "games": 24,
+      "wins": 5,
       "ot_wins": 1,
       "ot_losses": 5,
       "losses": 13,
-      "score": "45:73",
-      "points": 19
+      "score": "47:73",
+      "points": 22
     }
   ]
 }
