@@ -1,7 +1,7 @@
 {
   "competition": "Tipsport extraliga",
   "source": "https://www.czehockey.cz/souteze-muzi/tipsport-extraliga",
-  "updated_at": "2026-12-17T20:31:12+01:00",
+  "updated_at": "2026-12-18T00:04:57+01:00",
   "teams": [
     {
       "position": 1,
@@ -17,12 +17,12 @@
     {
       "position": 2,
       "team": "HC Oceláři Třinec",
-      "games": 26,
+      "games": 27,
       "wins": 17,
       "ot_wins": 2,
       "ot_losses": 1,
-      "losses": 6,
-      "score": "95:65",
+      "losses": 7,
+      "score": "95:69",
       "points": 56
     },
     {
@@ -71,6 +71,17 @@
     },
     {
       "position": 7,
+      "team": "BYD Energie Karlovy Vary",
+      "games": 27,
+      "wins": 12,
+      "ot_wins": 2,
+      "ot_losses": 1,
+      "losses": 12,
+      "score": "63:56",
+      "points": 41
+    },
+    {
+      "position": 8,
       "team": "BANES Motor České Budějovice",
       "games": 26,
       "wins": 13,
@@ -79,17 +90,6 @@
       "losses": 11,
       "score": "67:73",
       "points": 41
-    },
-    {
-      "position": 8,
-      "team": "BYD Energie Karlovy Vary",
-      "games": 26,
-      "wins": 11,
-      "ot_wins": 2,
-      "ot_losses": 1,
-      "losses": 12,
-      "score": "59:56",
-      "points": 38
     },
     {
       "position": 9,
