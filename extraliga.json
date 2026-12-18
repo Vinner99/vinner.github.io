@@ -1,18 +1,18 @@
 {
   "competition": "Tipsport extraliga",
   "source": "https://www.czehockey.cz/souteze-muzi/tipsport-extraliga",
-  "updated_at": "2026-12-18T16:20:50+01:00",
+  "updated_at": "2026-12-18T20:56:55+01:00",
   "teams": [
     {
       "position": 1,
       "team": "HC DYNAMO PARDUBICE",
-      "games": 26,
-      "wins": 18,
+      "games": 27,
+      "wins": 19,
       "ot_wins": 2,
       "ot_losses": 1,
       "losses": 5,
-      "score": "100:59",
-      "points": 59
+      "score": "102:60",
+      "points": 62
     },
     {
       "position": 2,
@@ -27,6 +27,17 @@
     },
     {
       "position": 3,
+      "team": "HC ŠKODA PLZEŇ",
+      "games": 27,
+      "wins": 8,
+      "ot_wins": 10,
+      "ot_losses": 1,
+      "losses": 8,
+      "score": "70:60",
+      "points": 45
+    },
+    {
+      "position": 4,
       "team": "Rytíři Kladno",
       "games": 27,
       "wins": 11,
@@ -37,40 +48,40 @@
       "points": 45
     },
     {
-      "position": 4,
+      "position": 5,
       "team": "Bílí Tygři Liberec",
-      "games": 26,
+      "games": 27,
       "wins": 12,
       "ot_wins": 1,
       "ot_losses": 5,
-      "losses": 8,
-      "score": "84:67",
+      "losses": 9,
+      "score": "85:71",
       "points": 43
     },
     {
-      "position": 5,
-      "team": "Mountfield HK, a.s.",
-      "games": 26,
-      "wins": 11,
-      "ot_wins": 3,
-      "ot_losses": 3,
-      "losses": 9,
-      "score": "70:61",
-      "points": 42
-    },
-    {
       "position": 6,
-      "team": "HC ŠKODA PLZEŇ",
-      "games": 26,
-      "wins": 7,
-      "ot_wins": 10,
-      "ot_losses": 1,
-      "losses": 8,
-      "score": "66:59",
-      "points": 42
+      "team": "BANES Motor České Budějovice",
+      "games": 27,
+      "wins": 13,
+      "ot_wins": 1,
+      "ot_losses": 2,
+      "losses": 11,
+      "score": "70:75",
+      "points": 43
     },
     {
       "position": 7,
+      "team": "Mountfield HK, a.s.",
+      "games": 27,
+      "wins": 11,
+      "ot_wins": 3,
+      "ot_losses": 3,
+      "losses": 10,
+      "score": "71:63",
+      "points": 42
+    },
+    {
+      "position": 8,
       "team": "BYD Energie Karlovy Vary",
       "games": 27,
       "wins": 12,
@@ -81,59 +92,48 @@
       "points": 41
     },
     {
-      "position": 8,
-      "team": "BANES Motor České Budějovice",
-      "games": 26,
-      "wins": 13,
-      "ot_wins": 0,
-      "ot_losses": 2,
-      "losses": 11,
-      "score": "67:73",
-      "points": 41
-    },
-    {
       "position": 9,
       "team": "HC Sparta Praha",
-      "games": 26,
+      "games": 27,
       "wins": 10,
-      "ot_wins": 1,
+      "ot_wins": 2,
       "ot_losses": 4,
       "losses": 11,
-      "score": "65:68",
-      "points": 36
+      "score": "69:71",
+      "points": 38
     },
     {
       "position": 10,
       "team": "HC KOMETA BRNO",
-      "games": 25,
+      "games": 26,
       "wins": 8,
-      "ot_wins": 4,
+      "ot_wins": 5,
       "ot_losses": 3,
       "losses": 10,
-      "score": "61:66",
-      "points": 35
+      "score": "64:68",
+      "points": 37
     },
     {
       "position": 11,
       "team": "HC Litvínov",
-      "games": 26,
+      "games": 27,
       "wins": 8,
       "ot_wins": 3,
-      "ot_losses": 1,
+      "ot_losses": 2,
       "losses": 14,
-      "score": "54:72",
-      "points": 31
+      "score": "56:75",
+      "points": 32
     },
     {
       "position": 12,
       "team": "BK Mladá Boleslav",
-      "games": 26,
+      "games": 27,
       "wins": 7,
       "ot_wins": 2,
-      "ot_losses": 4,
+      "ot_losses": 5,
       "losses": 13,
-      "score": "57:80",
-      "points": 29
+      "score": "59:83",
+      "points": 30
     },
     {
       "position": 13,
@@ -149,13 +149,13 @@
     {
       "position": 14,
       "team": "HC Olomouc",
-      "games": 26,
+      "games": 27,
       "wins": 5,
       "ot_wins": 2,
-      "ot_losses": 6,
+      "ot_losses": 7,
       "losses": 13,
-      "score": "55:81",
-      "points": 25
+      "score": "58:85",
+      "points": 26
     }
   ]
 }
